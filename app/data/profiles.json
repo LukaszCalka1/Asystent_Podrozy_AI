@@ -1,0 +1,131 @@
+[
+  {
+    "slug": "budget-explorer",
+    "display_name": "Oszczędny odkrywca niszowych miejsc",
+    "is_demo": true,
+    "is_cold_start": false,
+    "budget": 2400,
+    "departure_airport": "KRK",
+    "max_transfers": 1,
+    "popularity_pref": "niche",
+    "trip_goal": "zwiedzanie",
+    "accommodation_pref": "apartament",
+    "climate_pref": "umiarkowany",
+    "preference_notes": "Unika zatłoczonych kurortów; lubi lokalną kuchnię i kameralne starówki.",
+    "trips": [
+      {
+        "destination_name": "Kotor",
+        "year": 2023,
+        "summary": "Świetny klimat zatoki i spokojne spacery po starym mieście."
+      },
+      {
+        "destination_name": "Płowdiw",
+        "year": 2024,
+        "summary": "Bardzo tanio, świetne jedzenie i zero tłumów."
+      },
+      {
+        "destination_name": "Sybin",
+        "year": 2025,
+        "summary": "Piękna architektura i świetna baza w góry za niewielki budżet."
+      }
+    ],
+    "searches": [
+      "tanie niszowe miasta w Europie na weekend",
+      "Bałkany poza sezonem bez tłumów",
+      "góry i zwiedzanie do 2500 zł z Krakowa"
+    ]
+  },
+  {
+    "slug": "warm-resort-fan",
+    "display_name": "Fan ciepłych kurortów all-inclusive",
+    "is_demo": true,
+    "is_cold_start": false,
+    "budget": 4200,
+    "departure_airport": "WAW",
+    "max_transfers": 0,
+    "popularity_pref": "touristy",
+    "trip_goal": "wypoczynek",
+    "accommodation_pref": "all-inclusive",
+    "climate_pref": "ciepły",
+    "preference_notes": "Lubi bezpośrednie loty z Warszawy, piaszczyste plaże i hotele z pełnym wyżywieniem.",
+    "trips": [
+      {
+        "destination_name": "Antalya",
+        "year": 2023,
+        "summary": "Super resort z basenami i jedzeniem all-inclusive, pełen relaks."
+      },
+      {
+        "destination_name": "Hurghada",
+        "year": 2024,
+        "summary": "Ciepłe morze i rafa koralowa, bezproblemowy lot bezpośredni."
+      },
+      {
+        "destination_name": "Kreta",
+        "year": 2025,
+        "summary": "Piękne plaże i słoneczna pogoda przez cały tydzień."
+      }
+    ],
+    "searches": [
+      "all-inclusive ciepłe morze bezpośredni lot z Warszawy",
+      "kurort 4 lub 5 gwiazdek przy plaży do 4500 zł",
+      "słoneczne wyspy na wypoczynek bez przesiadek"
+    ]
+  },
+  {
+    "slug": "new-user",
+    "display_name": "Nowy użytkownik – pusty profil",
+    "is_demo": true,
+    "is_cold_start": true,
+    "budget": null,
+    "departure_airport": null,
+    "max_transfers": null,
+    "popularity_pref": null,
+    "trip_goal": null,
+    "accommodation_pref": null,
+    "climate_pref": null,
+    "preference_notes": "",
+    "trips": [],
+    "searches": []
+  },
+  {
+    "slug": "mixed-traveler",
+    "display_name": "Podróżnik eklektyczny – miks stylów",
+    "is_demo": true,
+    "is_cold_start": false,
+    "budget": 4800,
+    "departure_airport": "GDN",
+    "max_transfers": 1,
+    "popularity_pref": "niche",
+    "trip_goal": "aktywny",
+    "accommodation_pref": "hotel",
+    "climate_pref": "umiarkowany",
+    "preference_notes": "Lubię skrajności: raz tani wypad z plecakiem, raz dalekie metropolie albo chłodne fiordy.",
+    "trips": [
+      {
+        "destination_name": "Berat",
+        "year": 2023,
+        "summary": "Tani, niszowy wypad z lokalnym klimatem i spokojnym zwiedzaniem."
+      },
+      {
+        "destination_name": "Tokio",
+        "year": 2024,
+        "summary": "Droga, intensywna metropolia — zachwyt kulturą, jedzeniem i technologią."
+      },
+      {
+        "destination_name": "Lofoty",
+        "year": 2025,
+        "summary": "Chłodny trekking nad fiordami i noclegi w domkach nad wodą."
+      },
+      {
+        "destination_name": "Majorka",
+        "year": 2025,
+        "summary": "Krótki, słoneczny reset na plaży po intensywnym roku."
+      }
+    ],
+    "searches": [
+      "nieoczywiste kierunki górskie lub wyspiarskie",
+      "egzotyka z 1 przesiadką albo tani city break w Europie",
+      "połączenie natury z dobrą bazą hotelową"
+    ]
+  }
+]
