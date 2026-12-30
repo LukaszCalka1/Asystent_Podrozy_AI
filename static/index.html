@@ -4,9 +4,21 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Asystent Podróży AI</title>
+  <link rel="stylesheet" href="/static/css/style.css">
 </head>
 <body>
-  <h1>Asystent Podróży AI</h1>
-  <p>Aplikacja działa. Tu pojawi się mapa rekomendacji i panel asystenta.</p>
+  <header class="app-header">
+    <h1>Asystent Podróży AI</h1>
+    <div class="profile-switcher">
+      <label for="profile-select">Profil:</label>
+      <select id="profile-select" aria-label="Wybierz profil">
+        <option value="">Ładowanie profili...</option>
+      </select>
+    </div>
+  </header>
+  <main id="app-content">
+    <p id="profile-status">Aplikacja działa. Tu pojawi się mapa rekomendacji i panel asystenta.</p>
+  </main>
+  <script src="/static/js/profiles.js"></script>
 </body>
 </html>
