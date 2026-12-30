@@ -1,0 +1,534 @@
+[
+  {
+    "name": "Majorka",
+    "country": "Hiszpania",
+    "lat": 39.5696,
+    "lon": 2.6502,
+    "budget_estimate": 3600,
+    "climate": "ciepły",
+    "popularity": "touristy",
+    "accommodation_type": "all-inclusive",
+    "trip_goal": "wypoczynek",
+    "departure_airports": ["WAW", "KRK", "GDN", "KTW", "WRO"],
+    "typical_transfers": 0,
+    "logistics_mock": {
+      "arrival_airport": "PMI",
+      "season_temp": "25-30°C (czerwiec-wrzesień)",
+      "sample_flight": "WAW -> PMI, ok. 3h 05min (bezpośredni)",
+      "accommodation": "Resort 4* all-inclusive blisko plaży"
+    }
+  },
+  {
+    "name": "Rzym",
+    "country": "Włochy",
+    "lat": 41.9028,
+    "lon": 12.4964,
+    "budget_estimate": 3200,
+    "climate": "ciepły",
+    "popularity": "touristy",
+    "accommodation_type": "hotel",
+    "trip_goal": "zwiedzanie",
+    "departure_airports": ["WAW", "KRK", "GDN", "KTW", "WRO"],
+    "typical_transfers": 0,
+    "logistics_mock": {
+      "arrival_airport": "FCO",
+      "season_temp": "20-29°C (kwiecień-październik)",
+      "sample_flight": "WAW -> FCO, ok. 2h 25min (bezpośredni)",
+      "accommodation": "Hotel 3* w centrum miasta"
+    }
+  },
+  {
+    "name": "Barcelona",
+    "country": "Hiszpania",
+    "lat": 41.3874,
+    "lon": 2.1686,
+    "budget_estimate": 3400,
+    "climate": "ciepły",
+    "popularity": "touristy",
+    "accommodation_type": "hotel",
+    "trip_goal": "zwiedzanie",
+    "departure_airports": ["WAW", "KRK", "GDN", "KTW", "WRO"],
+    "typical_transfers": 0,
+    "logistics_mock": {
+      "arrival_airport": "BCN",
+      "season_temp": "21-28°C (maj-październik)",
+      "sample_flight": "WAW -> BCN, ok. 3h 00min (bezpośredni)",
+      "accommodation": "Hotel 3* w dzielnicy Eixample"
+    }
+  },
+  {
+    "name": "Kreta",
+    "country": "Grecja",
+    "lat": 35.3387,
+    "lon": 25.1442,
+    "budget_estimate": 3800,
+    "climate": "ciepły",
+    "popularity": "touristy",
+    "accommodation_type": "all-inclusive",
+    "trip_goal": "wypoczynek",
+    "departure_airports": ["WAW", "KRK", "KTW", "WRO", "GDN"],
+    "typical_transfers": 0,
+    "logistics_mock": {
+      "arrival_airport": "HER",
+      "season_temp": "26-31°C (czerwiec-wrzesień)",
+      "sample_flight": "WAW -> HER, ok. 3h 00min (bezpośredni)",
+      "accommodation": "Hotel 4* all-inclusive z basenem"
+    }
+  },
+  {
+    "name": "Antalya",
+    "country": "Turcja",
+    "lat": 36.8969,
+    "lon": 30.7133,
+    "budget_estimate": 3300,
+    "climate": "ciepły",
+    "popularity": "touristy",
+    "accommodation_type": "all-inclusive",
+    "trip_goal": "wypoczynek",
+    "departure_airports": ["WAW", "KRK", "KTW", "WRO", "GDN"],
+    "typical_transfers": 0,
+    "logistics_mock": {
+      "arrival_airport": "AYT",
+      "season_temp": "27-34°C (maj-październik)",
+      "sample_flight": "WAW -> AYT, ok. 3h 05min (bezpośredni)",
+      "accommodation": "Resort 5* all-inclusive nad morzem"
+    }
+  },
+  {
+    "name": "Hurghada",
+    "country": "Egipt",
+    "lat": 27.2579,
+    "lon": 33.8116,
+    "budget_estimate": 3100,
+    "climate": "ciepły",
+    "popularity": "touristy",
+    "accommodation_type": "all-inclusive",
+    "trip_goal": "wypoczynek",
+    "departure_airports": ["WAW", "KTW", "KRK", "WRO", "GDN"],
+    "typical_transfers": 0,
+    "logistics_mock": {
+      "arrival_airport": "HRG",
+      "season_temp": "24-33°C (cały rok)",
+      "sample_flight": "WAW -> HRG, ok. 4h 30min (bezpośredni)",
+      "accommodation": "Resort 4* all-inclusive przy rafie"
+    }
+  },
+  {
+    "name": "Teneryfa",
+    "country": "Hiszpania",
+    "lat": 28.2916,
+    "lon": -16.6291,
+    "budget_estimate": 4200,
+    "climate": "ciepły",
+    "popularity": "touristy",
+    "accommodation_type": "all-inclusive",
+    "trip_goal": "wypoczynek",
+    "departure_airports": ["WAW", "KRK", "KTW", "WRO", "GDN"],
+    "typical_transfers": 0,
+    "logistics_mock": {
+      "arrival_airport": "TFS",
+      "season_temp": "22-27°C (cały rok)",
+      "sample_flight": "WAW -> TFS, ok. 5h 40min (bezpośredni)",
+      "accommodation": "Hotel 4* all-inclusive na południu wyspy"
+    }
+  },
+  {
+    "name": "Paryż",
+    "country": "Francja",
+    "lat": 48.8566,
+    "lon": 2.3522,
+    "budget_estimate": 4100,
+    "climate": "umiarkowany",
+    "popularity": "touristy",
+    "accommodation_type": "hotel",
+    "trip_goal": "zwiedzanie",
+    "departure_airports": ["WAW", "KRK", "GDN", "WRO"],
+    "typical_transfers": 0,
+    "logistics_mock": {
+      "arrival_airport": "CDG",
+      "season_temp": "16-25°C (kwiecień-październik)",
+      "sample_flight": "WAW -> CDG, ok. 2h 25min (bezpośredni)",
+      "accommodation": "Hotel butikowy 3* blisko metra"
+    }
+  },
+  {
+    "name": "Lizbona",
+    "country": "Portugalia",
+    "lat": 38.7223,
+    "lon": -9.1393,
+    "budget_estimate": 3500,
+    "climate": "ciepły",
+    "popularity": "touristy",
+    "accommodation_type": "apartament",
+    "trip_goal": "zwiedzanie",
+    "departure_airports": ["WAW", "KRK", "WRO"],
+    "typical_transfers": 0,
+    "logistics_mock": {
+      "arrival_airport": "LIS",
+      "season_temp": "20-28°C (kwiecień-październik)",
+      "sample_flight": "WAW -> LIS, ok. 4h 05min (bezpośredni)",
+      "accommodation": "Apartament w dzielnicy Alfama lub Baixa"
+    }
+  },
+  {
+    "name": "Dubrownik",
+    "country": "Chorwacja",
+    "lat": 42.6507,
+    "lon": 18.0944,
+    "budget_estimate": 3700,
+    "climate": "ciepły",
+    "popularity": "touristy",
+    "accommodation_type": "hotel",
+    "trip_goal": "wypoczynek",
+    "departure_airports": ["WAW", "KRK", "WRO", "KTW"],
+    "typical_transfers": 0,
+    "logistics_mock": {
+      "arrival_airport": "DBV",
+      "season_temp": "24-30°C (czerwiec-wrzesień)",
+      "sample_flight": "WAW -> DBV, ok. 2h 05min (bezpośredni)",
+      "accommodation": "Hotel 4* z widokiem na Adriatyk"
+    }
+  },
+  {
+    "name": "Praga",
+    "country": "Czechy",
+    "lat": 50.0755,
+    "lon": 14.4378,
+    "budget_estimate": 1800,
+    "climate": "umiarkowany",
+    "popularity": "touristy",
+    "accommodation_type": "hotel",
+    "trip_goal": "zwiedzanie",
+    "departure_airports": ["WAW", "KRK", "GDN"],
+    "typical_transfers": 0,
+    "logistics_mock": {
+      "arrival_airport": "PRG",
+      "season_temp": "15-24°C (kwiecień-październik)",
+      "sample_flight": "WAW -> PRG, ok. 1h 15min (bezpośredni)",
+      "accommodation": "Hotel 3* w pobliżu Starego Miasta"
+    }
+  },
+  {
+    "name": "Dubaj",
+    "country": "Zjednoczone Emiraty Arabskie",
+    "lat": 25.2048,
+    "lon": 55.2708,
+    "budget_estimate": 6500,
+    "climate": "tropikalny",
+    "popularity": "touristy",
+    "accommodation_type": "all-inclusive",
+    "trip_goal": "wypoczynek",
+    "departure_airports": ["WAW", "KRK"],
+    "typical_transfers": 0,
+    "logistics_mock": {
+      "arrival_airport": "DXB",
+      "season_temp": "24-32°C (listopad-kwiecień)",
+      "sample_flight": "WAW -> DXB, ok. 5h 55min (bezpośredni)",
+      "accommodation": "Hotel 5* all-inclusive w okolicy Marina"
+    }
+  },
+  {
+    "name": "Bali",
+    "country": "Indonezja",
+    "lat": -8.6705,
+    "lon": 115.2126,
+    "budget_estimate": 7800,
+    "climate": "tropikalny",
+    "popularity": "touristy",
+    "accommodation_type": "hotel",
+    "trip_goal": "wypoczynek",
+    "departure_airports": ["WAW", "KRK"],
+    "typical_transfers": 1,
+    "logistics_mock": {
+      "arrival_airport": "DPS",
+      "season_temp": "27-31°C (maj-październik)",
+      "sample_flight": "WAW -> DPS, ok. 16h 30min (1 przesiadka)",
+      "accommodation": "Hotel butikowy 4* w Ubud lub Canggu"
+    }
+  },
+  {
+    "name": "Tokio",
+    "country": "Japonia",
+    "lat": 35.6762,
+    "lon": 139.6503,
+    "budget_estimate": 8900,
+    "climate": "umiarkowany",
+    "popularity": "touristy",
+    "accommodation_type": "hotel",
+    "trip_goal": "zwiedzanie",
+    "departure_airports": ["WAW"],
+    "typical_transfers": 1,
+    "logistics_mock": {
+      "arrival_airport": "HND",
+      "season_temp": "16-24°C (wiosna i jesień)",
+      "sample_flight": "WAW -> HND, ok. 14h 40min (1 przesiadka)",
+      "accommodation": "Hotel 3* w dzielnicy Shinjuku lub Shibuya"
+    }
+  },
+  {
+    "name": "Kotor",
+    "country": "Czarnogóra",
+    "lat": 42.4247,
+    "lon": 18.7712,
+    "budget_estimate": 2300,
+    "climate": "ciepły",
+    "popularity": "niche",
+    "accommodation_type": "apartament",
+    "trip_goal": "zwiedzanie",
+    "departure_airports": ["WAW", "KRK", "KTW", "WRO"],
+    "typical_transfers": 0,
+    "logistics_mock": {
+      "arrival_airport": "TIV",
+      "season_temp": "22-29°C (maj-wrzesień)",
+      "sample_flight": "WAW -> TIV, ok. 2h 00min (bezpośredni)",
+      "accommodation": "Apartament nad Zatoką Kotorską"
+    }
+  },
+  {
+    "name": "Berat",
+    "country": "Albania",
+    "lat": 40.7058,
+    "lon": 19.9522,
+    "budget_estimate": 1900,
+    "climate": "ciepły",
+    "popularity": "niche",
+    "accommodation_type": "pensjonat",
+    "trip_goal": "zwiedzanie",
+    "departure_airports": ["WAW", "KRK", "KTW", "WRO", "GDN"],
+    "typical_transfers": 0,
+    "logistics_mock": {
+      "arrival_airport": "TIA",
+      "season_temp": "22-30°C (maj-wrzesień)",
+      "sample_flight": "WAW -> TIA, ok. 2h 15min (bezpośredni)",
+      "accommodation": "Rodzinny pensjonat w zabytkowej dzielnicy Mangalem"
+    }
+  },
+  {
+    "name": "Matera",
+    "country": "Włochy",
+    "lat": 40.6663,
+    "lon": 16.6043,
+    "budget_estimate": 2800,
+    "climate": "ciepły",
+    "popularity": "niche",
+    "accommodation_type": "apartament",
+    "trip_goal": "zwiedzanie",
+    "departure_airports": ["WAW", "KRK", "KTW", "WRO"],
+    "typical_transfers": 0,
+    "logistics_mock": {
+      "arrival_airport": "BRI",
+      "season_temp": "21-29°C (maj-październik)",
+      "sample_flight": "KRK -> BRI, ok. 2h 00min (bezpośredni)",
+      "accommodation": "Apartament w kamiennej dzielnicy Sassi"
+    }
+  },
+  {
+    "name": "Płowdiw",
+    "country": "Bułgaria",
+    "lat": 42.1354,
+    "lon": 24.7453,
+    "budget_estimate": 1700,
+    "climate": "ciepły",
+    "popularity": "niche",
+    "accommodation_type": "hostel",
+    "trip_goal": "zwiedzanie",
+    "departure_airports": ["WAW", "KRK", "WRO"],
+    "typical_transfers": 0,
+    "logistics_mock": {
+      "arrival_airport": "PDV",
+      "season_temp": "21-30°C (maj-wrzesień)",
+      "sample_flight": "WAW -> SOF/PDV, ok. 2h 00min (bezpośredni)",
+      "accommodation": "Klimatyczny hostel w dzielnicy Kapana"
+    }
+  },
+  {
+    "name": "Sybin",
+    "country": "Rumunia",
+    "lat": 45.7983,
+    "lon": 24.1256,
+    "budget_estimate": 1800,
+    "climate": "umiarkowany",
+    "popularity": "niche",
+    "accommodation_type": "pensjonat",
+    "trip_goal": "zwiedzanie",
+    "departure_airports": ["WAW", "KRK"],
+    "typical_transfers": 0,
+    "logistics_mock": {
+      "arrival_airport": "SBZ",
+      "season_temp": "17-25°C (maj-wrzesień)",
+      "sample_flight": "WAW -> SBZ, ok. 1h 45min (bezpośredni)",
+      "accommodation": "Pensjonat na transylwańskiej starówce"
+    }
+  },
+  {
+    "name": "Lublana",
+    "country": "Słowenia",
+    "lat": 46.0569,
+    "lon": 14.5058,
+    "budget_estimate": 2500,
+    "climate": "umiarkowany",
+    "popularity": "niche",
+    "accommodation_type": "apartament",
+    "trip_goal": "aktywny",
+    "departure_airports": ["WAW"],
+    "typical_transfers": 0,
+    "logistics_mock": {
+      "arrival_airport": "LJU",
+      "season_temp": "18-26°C (maj-wrzesień)",
+      "sample_flight": "WAW -> LJU, ok. 1h 40min (bezpośredni)",
+      "accommodation": "Apartament w centrum z bazą wypadową nad Bled"
+    }
+  },
+  {
+    "name": "Alghero – Sardynia",
+    "country": "Włochy",
+    "lat": 40.558,
+    "lon": 8.3193,
+    "budget_estimate": 3400,
+    "climate": "ciepły",
+    "popularity": "niche",
+    "accommodation_type": "apartament",
+    "trip_goal": "wypoczynek",
+    "departure_airports": ["WAW", "KRK", "KTW"],
+    "typical_transfers": 0,
+    "logistics_mock": {
+      "arrival_airport": "AHO",
+      "season_temp": "24-30°C (czerwiec-wrzesień)",
+      "sample_flight": "KTW -> AHO, ok. 2h 30min (bezpośredni)",
+      "accommodation": "Apartament w pobliżu plaż północnej Sardynii"
+    }
+  },
+  {
+    "name": "Mestia",
+    "country": "Gruzja",
+    "lat": 43.0458,
+    "lon": 42.7278,
+    "budget_estimate": 2700,
+    "climate": "chłodny",
+    "popularity": "niche",
+    "accommodation_type": "pensjonat",
+    "trip_goal": "aktywny",
+    "departure_airports": ["WAW", "KRK", "KTW", "GDN"],
+    "typical_transfers": 1,
+    "logistics_mock": {
+      "arrival_airport": "KUT",
+      "season_temp": "12-21°C (czerwiec-wrzesień)",
+      "sample_flight": "WAW -> KUT + transfer górski, ok. 3h 40min lotu",
+      "accommodation": "Górski pensjonat w Swanetii z domową kuchnią"
+    }
+  },
+  {
+    "name": "Azory – São Miguel",
+    "country": "Portugalia",
+    "lat": 37.7412,
+    "lon": -25.6756,
+    "budget_estimate": 4300,
+    "climate": "umiarkowany",
+    "popularity": "niche",
+    "accommodation_type": "apartament",
+    "trip_goal": "aktywny",
+    "departure_airports": ["WAW", "KRK"],
+    "typical_transfers": 1,
+    "logistics_mock": {
+      "arrival_airport": "PDL",
+      "season_temp": "19-24°C (maj-październik)",
+      "sample_flight": "WAW -> PDL, ok. 7h 30min (1 przesiadka w LIS)",
+      "accommodation": "Apartament w Ponta Delgada blisko szlaków"
+    }
+  },
+  {
+    "name": "Wyspy Owcze",
+    "country": "Dania",
+    "lat": 62.0079,
+    "lon": -6.7909,
+    "budget_estimate": 5600,
+    "climate": "chłodny",
+    "popularity": "niche",
+    "accommodation_type": "pensjonat",
+    "trip_goal": "aktywny",
+    "departure_airports": ["WAW", "GDN", "KRK"],
+    "typical_transfers": 1,
+    "logistics_mock": {
+      "arrival_airport": "FAE",
+      "season_temp": "10-14°C (czerwiec-sierpień)",
+      "sample_flight": "WAW -> FAE, ok. 5h 15min (1 przesiadka w CPH)",
+      "accommodation": "Kameralny pensjonat z widokiem na fiordy"
+    }
+  },
+  {
+    "name": "Lofoty",
+    "country": "Norwegia",
+    "lat": 68.2342,
+    "lon": 14.5683,
+    "budget_estimate": 5900,
+    "climate": "chłodny",
+    "popularity": "niche",
+    "accommodation_type": "apartament",
+    "trip_goal": "aktywny",
+    "departure_airports": ["WAW", "GDN", "KRK"],
+    "typical_transfers": 1,
+    "logistics_mock": {
+      "arrival_airport": "EVE",
+      "season_temp": "11-16°C (czerwiec-sierpień)",
+      "sample_flight": "GDN -> EVE, ok. 4h 50min (1 przesiadka w OSL)",
+      "accommodation": "Domek rybacki rorbu nad wodą"
+    }
+  },
+  {
+    "name": "Essaouira",
+    "country": "Maroko",
+    "lat": 31.5085,
+    "lon": -9.7595,
+    "budget_estimate": 3000,
+    "climate": "ciepły",
+    "popularity": "niche",
+    "accommodation_type": "pensjonat",
+    "trip_goal": "wypoczynek",
+    "departure_airports": ["WAW", "KRK"],
+    "typical_transfers": 1,
+    "logistics_mock": {
+      "arrival_airport": "ESU",
+      "season_temp": "20-26°C (kwiecień-listopad)",
+      "sample_flight": "WAW -> ESU/RAK, ok. 6h 20min (1 przesiadka)",
+      "accommodation": "Tradycyjny riad w białej medynie"
+    }
+  },
+  {
+    "name": "Salala",
+    "country": "Oman",
+    "lat": 17.0151,
+    "lon": 54.0924,
+    "budget_estimate": 6200,
+    "climate": "tropikalny",
+    "popularity": "niche",
+    "accommodation_type": "all-inclusive",
+    "trip_goal": "wypoczynek",
+    "departure_airports": ["WAW", "KTW"],
+    "typical_transfers": 1,
+    "logistics_mock": {
+      "arrival_airport": "SLL",
+      "season_temp": "26-31°C (październik-kwiecień)",
+      "sample_flight": "WAW -> SLL, ok. 8h 40min (1 przesiadka)",
+      "accommodation": "Resort 5* all-inclusive przy oceanie"
+    }
+  },
+  {
+    "name": "El Chaltén – Patagonia",
+    "country": "Argentyna",
+    "lat": -49.3315,
+    "lon": -72.8863,
+    "budget_estimate": 9500,
+    "climate": "chłodny",
+    "popularity": "niche",
+    "accommodation_type": "hostel",
+    "trip_goal": "aktywny",
+    "departure_airports": ["WAW"],
+    "typical_transfers": 2,
+    "logistics_mock": {
+      "arrival_airport": "FTE",
+      "season_temp": "8-17°C (listopad-marzec)",
+      "sample_flight": "WAW -> FTE, ok. 22h 00min (2 przesiadki)",
+      "accommodation": "Trekkingowy hostel pod szczytem Fitz Roy"
+    }
+  }
+]
