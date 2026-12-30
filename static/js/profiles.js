@@ -31,6 +31,7 @@ async function initProfileSelector() {
     const activeId = exists ? savedId : String(profiles[0].id);
     select.value = activeId;
     saveProfileId(activeId);
+    window.dispatchEvent(new CustomEvent("profile:changed", { detail: { profileId: Number(activeId) } }));
     select.addEventListener("change", () => {
       saveProfileId(select.value);
       window.dispatchEvent(new CustomEvent("profile:changed", { detail: { profileId: Number(select.value) } }));
