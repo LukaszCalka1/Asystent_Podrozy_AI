@@ -8,7 +8,7 @@ function renderProfileStatus(profile) {
   const statusEl = document.getElementById("profile-status");
   if (!statusEl) return;
   if (profile.is_cold_start) {
-    statusEl.textContent = `Aktywny profil: ${profile.display_name} (nowy profil — brak zapisanych preferencji, wymagany onboarding).`;
+    statusEl.textContent = `Aktywny profil: ${profile.display_name} (nowy profil – brak zapisanych preferencji, wymagany onboarding).`;
     return;
   }
   const budgetText = profile.budget ? `${profile.budget} PLN` : "brak";

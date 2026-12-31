@@ -41,3 +41,93 @@ body {
 #app-content {
   padding: 20px;
 }
+
+.recommendations-view {
+  max-width: 760px;
+  margin-top: 16px;
+  padding: 20px;
+  background: #ffffff;
+  border: 1px solid #e5e7eb;
+  border-radius: 10px;
+}
+
+.recommendations-view h2 {
+  margin: 0 0 8px;
+  font-size: 1.15rem;
+}
+
+.recommendations-list {
+  margin: 12px 0 0;
+  padding-left: 18px;
+}
+
+.onboarding-panel {
+  max-width: 760px;
+  margin-top: 16px;
+  padding: 20px;
+  background: #ffffff;
+  border: 1px solid #e5e7eb;
+  border-radius: 10px;
+}
+
+.onboarding-panel h2 {
+  margin: 0 0 8px;
+  font-size: 1.15rem;
+}
+
+.onboarding-lead {
+  margin: 0 0 16px;
+  color: #4b5563;
+}
+
+.form-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 14px;
+}
+
+.form-grid label {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  font-size: 0.92rem;
+}
+
+.form-grid input,
+.form-grid select {
+  padding: 8px 10px;
+  border: 1px solid #d1d5db;
+  border-radius: 6px;
+  font-size: 0.95rem;
+  background: #ffffff;
+}
+
+.form-grid input.invalid,
+.form-grid select.invalid {
+  border-color: #dc2626;
+}
+
+.field-error {
+  min-height: 1.1em;
+  color: #b91c1c;
+  font-size: 0.82rem;
+}
+
+.form-error {
+  color: #b91c1c;
+}
+
+.form-success {
+  color: #047857;
+}
+
+#onboarding-form button {
+  margin-top: 8px;
+  padding: 8px 14px;
+  border: 0;
+  border-radius: 6px;
+  background: #1d4ed8;
+  color: #ffffff;
+  font-size: 0.95rem;
+  cursor: pointer;
+}
