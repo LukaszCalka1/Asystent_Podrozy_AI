@@ -18,8 +18,106 @@
   </header>
   <main id="app-content">
     <p id="profile-status">Aplikacja działa. Tu pojawi się mapa rekomendacji i panel asystenta.</p>
+    <section id="recommendations-view" class="recommendations-view" hidden>
+      <h2>Rekomendacje</h2>
+      <p id="recommendations-status">Tu pojawi się mapa i lista proponowanych kierunków.</p>
+      <ul id="recommendations-list" class="recommendations-list"></ul>
+    </section>
+    <section id="onboarding-panel" class="onboarding-panel" hidden>
+      <h2>Uzupełnij preferencje podróży</h2>
+      <p class="onboarding-lead">Nie masz jeszcze historii wyjazdów. Wypełnij krótki formularz, a asystent dobierze pierwsze kierunki.</p>
+      <form id="onboarding-form" novalidate>
+        <div class="form-grid">
+          <label>
+            Orientacyjny budżet (PLN)
+            <input id="budget" name="budget" type="number" min="500" max="20000" step="50" required>
+            <span class="field-error" data-error-for="budget"></span>
+          </label>
+          <label>
+            Preferowane lotnisko wylotu
+            <select id="departure_airport" name="departure_airport" required>
+              <option value="">Wybierz lotnisko</option>
+              <option value="WAW">Warszawa Chopina (WAW)</option>
+              <option value="WMI">Warszawa Modlin (WMI)</option>
+              <option value="RDO">Warszawa-Radom (RDO)</option>
+              <option value="KRK">Kraków-Balice (KRK)</option>
+              <option value="GDN">Gdańsk (GDN)</option>
+              <option value="KTW">Katowice-Pyrzowice (KTW)</option>
+              <option value="WRO">Wrocław (WRO)</option>
+              <option value="POZ">Poznań-Ławica (POZ)</option>
+              <option value="RZE">Rzeszów-Jasionka (RZE)</option>
+              <option value="SZZ">Szczecin-Goleniów (SZZ)</option>
+              <option value="LCJ">Łódź (LCJ)</option>
+              <option value="LUZ">Lublin (LUZ)</option>
+              <option value="BZG">Bydgoszcz (BZG)</option>
+              <option value="IEG">Zielona Góra-Babimost (IEG)</option>
+              <option value="SZY">Olsztyn-Mazury (SZY)</option>
+            </select>
+            <span class="field-error" data-error-for="departure_airport"></span>
+          </label>
+          <label>
+            Akceptowalne przesiadki
+            <select id="max_transfers" name="max_transfers" required>
+              <option value="">Wybierz liczbę przesiadek</option>
+              <option value="0">Tylko lot bezpośredni</option>
+              <option value="1">Maksymalnie 1 przesiadka</option>
+              <option value="2">Maksymalnie 2 przesiadki</option>
+              <option value="3">Maksymalnie 3 przesiadki</option>
+            </select>
+            <span class="field-error" data-error-for="max_transfers"></span>
+          </label>
+          <label>
+            Popularność kierunku
+            <select id="popularity_pref" name="popularity_pref" required>
+              <option value="">Wybierz preferencję</option>
+              <option value="niche">Niszowe miejsca</option>
+              <option value="touristy">Popularne kierunki turystyczne</option>
+            </select>
+            <span class="field-error" data-error-for="popularity_pref"></span>
+          </label>
+          <label>
+            Cel podróży
+            <select id="trip_goal" name="trip_goal" required>
+              <option value="">Wybierz cel</option>
+              <option value="wypoczynek">Wypoczynek</option>
+              <option value="zwiedzanie">Zwiedzanie</option>
+              <option value="aktywny">Aktywny wypoczynek</option>
+            </select>
+            <span class="field-error" data-error-for="trip_goal"></span>
+          </label>
+          <label>
+            Preferowany nocleg
+            <select id="accommodation_pref" name="accommodation_pref" required>
+              <option value="">Wybierz nocleg</option>
+              <option value="hotel">Hotel</option>
+              <option value="all-inclusive">All-inclusive</option>
+              <option value="apartament">Apartament</option>
+              <option value="pensjonat">Pensjonat</option>
+              <option value="hostel">Hostel</option>
+            </select>
+            <span class="field-error" data-error-for="accommodation_pref"></span>
+          </label>
+          <label>
+            Preferowany klimat
+            <select id="climate_pref" name="climate_pref" required>
+              <option value="">Wybierz klimat</option>
+              <option value="ciepły">Ciepły</option>
+              <option value="umiarkowany">Umiarkowany</option>
+              <option value="chłodny">Chłodny</option>
+              <option value="tropikalny">Tropikalny</option>
+            </select>
+            <span class="field-error" data-error-for="climate_pref"></span>
+          </label>
+        </div>
+        <p id="onboarding-form-error" class="form-error" hidden></p>
+        <p id="onboarding-form-success" class="form-success" hidden></p>
+        <button type="submit">Zapisz preferencje</button>
+      </form>
+    </section>
   </main>
   <script src="/static/js/app.js"></script>
   <script src="/static/js/profiles.js"></script>
+  <script src="/static/js/recommendations.js"></script>
+  <script src="/static/js/onboarding.js"></script>
 </body>
 </html>
